@@ -1,0 +1,853 @@
+{
+  "models/car_rental_optimization_milp.py": {
+    "source": "car_rental_optimization/car_rental_optimization_milp.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with HiGHS instead of cuOpt. Fleets of 72 and of 73 cars are equally good.",
+    "expected": {
+      "objective": 28755.0
+    }
+  },
+  "models/diet_optimization_lp.py": {
+    "source": "diet_optimization/diet_optimization_lp.ipynb, CVXPY_integration_example/diet_optimization.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with HiGHS instead of cuOpt.",
+    "expected": {
+      "objective": 11.828861111111111,
+      "servings": {
+        "hamburger": 0.6045138888888888,
+        "chicken": 0.0,
+        "hot dog": 0.0,
+        "fries": 0.0,
+        "macaroni": 0.0,
+        "pizza": 0.0,
+        "salad": 0.0,
+        "milk": 6.970138888888889,
+        "ice cream": 2.5913194444444447
+      },
+      "dual_min": {
+        "calories": 0.003417989417989418,
+        "protein": 0.09299603174603173,
+        "fat": -0.0,
+        "sodium": -0.0
+      },
+      "dual_max": {
+        "calories": -0.0,
+        "fat": -0.0,
+        "sodium": -0.0015661375661375652
+      },
+      "reduced_costs": {
+        "hamburger": 0.0,
+        "chicken": 0.3422751322751316,
+        "hot dog": 0.5450529100529091,
+        "fries": 0.6420370370370367,
+        "macaroni": 1.3367989417989412,
+        "pizza": 0.7855357142857136,
+        "salad": 0.4397156084656082,
+        "milk": 0.0,
+        "ice cream": 0.0
+      }
+    }
+  },
+  "models/diet_optimization_milp.py": {
+    "source": "diet_optimization/diet_optimization_milp.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with HiGHS instead of cuOpt.",
+    "expected": {
+      "base": {
+        "objective": 12.780000000000001,
+        "servings": {
+          "hamburger": -0.0,
+          "chicken": -0.0,
+          "hot dog": -0.0,
+          "fries": -0.0,
+          "macaroni": -0.0,
+          "pizza": -0.0,
+          "salad": -0.0,
+          "milk": 9.0,
+          "ice cream": 3.0
+        }
+      },
+      "dairy_limit": {
+        "objective": 13.08,
+        "servings": {
+          "hamburger": -0.0,
+          "chicken": -0.0,
+          "hot dog": -0.0,
+          "fries": 1.0,
+          "macaroni": -0.0,
+          "pizza": -0.0,
+          "salad": -0.0,
+          "milk": 9.0,
+          "ice cream": 2.0
+        }
+      }
+    }
+  },
+  "models/production_planning_example_pulp.py": {
+    "source": "PuLP_integration_example/Production_Planning_Example_Pulp.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with HiGHS instead of cuOpt.",
+    "expected": {
+      "objective": 6320.0,
+      "x": [
+        2.0,
+        44.0,
+        1.0
+      ]
+    }
+  },
+  "models/simple_lp_pulp.py": {
+    "source": "PuLP_integration_example/Simple_LP_pulp.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with HiGHS instead of cuOpt. The optimal x is not unique, so only the objective is compared.",
+    "expected": {
+      "objective": -15.22091260446784
+    }
+  },
+  "models/simple_mip_pulp.py": {
+    "source": "PuLP_integration_example/Simple_MIP_pulp.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with HiGHS instead of cuOpt. The notebook states x = 10, y = 0.",
+    "expected": {
+      "objective": 20.0,
+      "x": [
+        10.0,
+        0.0
+      ]
+    }
+  },
+  "models/sudoku_pulp.py": {
+    "source": "PuLP_integration_example/Sudoku_pulp.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with HiGHS instead of cuOpt.",
+    "expected": {
+      "grid": [
+        [
+          5,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          1,
+          2
+        ],
+        [
+          6,
+          7,
+          2,
+          1,
+          9,
+          5,
+          3,
+          4,
+          8
+        ],
+        [
+          1,
+          9,
+          8,
+          3,
+          4,
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          5,
+          9,
+          7,
+          6,
+          1,
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          2,
+          6,
+          8,
+          5,
+          3,
+          7,
+          9,
+          1
+        ],
+        [
+          7,
+          1,
+          3,
+          9,
+          2,
+          4,
+          8,
+          5,
+          6
+        ],
+        [
+          9,
+          6,
+          1,
+          5,
+          3,
+          7,
+          2,
+          8,
+          4
+        ],
+        [
+          2,
+          8,
+          7,
+          4,
+          1,
+          9,
+          6,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          2,
+          8,
+          6,
+          1,
+          7,
+          9
+        ]
+      ]
+    }
+  },
+  "models/p_median_problem.py": {
+    "source": "Pyomo_integration_example/p_median_problem.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with HiGHS instead of cuOpt.",
+    "expected": {
+      "uncapacitated": {
+        "objective": 907.6072114819314
+      },
+      "capacitated": {
+        "objective": 948.985746096686
+      }
+    }
+  },
+  "models/transport_cuopt.py": {
+    "source": "GAMSPy_integration_example/transport_cuopt.ipynb",
+    "kind": "published",
+    "note": "Saved output of the notebook. The shipments are not unique.",
+    "expected": {
+      "objective": 153.675
+    }
+  },
+  "models/server_linear_programming.py": {
+    "source": "sample_lp_sever_notebooks/*.ipynb",
+    "kind": "published",
+    "expected": {
+      "linear": {
+        "objective": 303.75,
+        "x": [
+          37.5,
+          38.75
+        ]
+      },
+      "mixed_integer": {
+        "objective": 303.5,
+        "x": [
+          37,
+          39.5
+        ]
+      }
+    }
+  },
+  "models/capacitated_emergency_shelter.py": {
+    "source": "emergency_management/capacitated_emergency_shelter.ipynb",
+    "kind": "published",
+    "atol": 0.0006,
+    "rtol": 1e-09,
+    "note": "Saved cuOpt output with three decimals; cuOpt reports all four as optimal.",
+    "expected": {
+      "classic": {
+        "objective": 7708.732,
+        "open": [
+          10,
+          14,
+          24,
+          28,
+          31,
+          32,
+          43,
+          48
+        ]
+      },
+      "capacitated": {
+        "objective": 7982.988
+      },
+      "preselected": {
+        "objective": 8552.286
+      },
+      "filled": {
+        "objective": 8814.721
+      }
+    }
+  },
+  "models/workforce_optimization_milp.py": {
+    "source": "workforce_optimization/workforce_optimization_milp.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with HiGHS instead of cuOpt.",
+    "expected": {
+      "objective": 468.0,
+      "objective_weekly_limit": 486.0
+    }
+  },
+  "models/workforce_optimization_multiobjective.py": {
+    "source": "workforce_optimization/workforce_optimization_multiobjective.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with HiGHS instead of cuOpt.",
+    "expected": {
+      "coverage": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          3,
+          24
+        ],
+        [
+          4,
+          32
+        ],
+        [
+          5,
+          40
+        ],
+        [
+          6,
+          48
+        ],
+        [
+          7,
+          56
+        ],
+        [
+          8,
+          64
+        ],
+        [
+          9,
+          72
+        ],
+        [
+          10,
+          80
+        ],
+        [
+          11,
+          88
+        ],
+        [
+          12,
+          96
+        ],
+        [
+          13,
+          104
+        ],
+        [
+          14,
+          112
+        ],
+        [
+          15,
+          120
+        ],
+        [
+          16,
+          128
+        ],
+        [
+          17,
+          136
+        ],
+        [
+          18,
+          144
+        ],
+        [
+          19,
+          152
+        ],
+        [
+          20,
+          160
+        ],
+        [
+          21,
+          168
+        ],
+        [
+          22,
+          176
+        ],
+        [
+          23,
+          185
+        ],
+        [
+          24,
+          194
+        ],
+        [
+          25,
+          203
+        ],
+        [
+          26,
+          212
+        ],
+        [
+          27,
+          221
+        ],
+        [
+          28,
+          230
+        ],
+        [
+          29,
+          240
+        ],
+        [
+          30,
+          250
+        ],
+        [
+          31,
+          260
+        ],
+        [
+          32,
+          270
+        ],
+        [
+          33,
+          280
+        ],
+        [
+          34,
+          290
+        ],
+        [
+          35,
+          300
+        ],
+        [
+          36,
+          310
+        ],
+        [
+          37,
+          320
+        ],
+        [
+          38,
+          330
+        ],
+        [
+          39,
+          340
+        ],
+        [
+          40,
+          350
+        ],
+        [
+          41,
+          360
+        ],
+        [
+          42,
+          370
+        ],
+        [
+          43,
+          380
+        ],
+        [
+          44,
+          390
+        ],
+        [
+          45,
+          401
+        ],
+        [
+          46,
+          412
+        ],
+        [
+          47,
+          423
+        ],
+        [
+          48,
+          434
+        ],
+        [
+          49,
+          445
+        ],
+        [
+          50,
+          456
+        ],
+        [
+          51,
+          468
+        ]
+      ],
+      "fairness": [
+        [
+          14,
+          468
+        ],
+        [
+          13,
+          468
+        ],
+        [
+          12,
+          468
+        ],
+        [
+          11,
+          468
+        ],
+        [
+          10,
+          470
+        ],
+        [
+          9,
+          473
+        ],
+        [
+          8,
+          484
+        ]
+      ]
+    }
+  },
+  "models/qp_portfolio_optimization.py": {
+    "source": "portfolio_optimization/QP_portfolio_optimization.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with Clarabel instead of cuOpt.",
+    "expected": {
+      "minimum_variance": {
+        "weights": [
+          0.9965389433421941,
+          7.359323094186e-12,
+          0.003053546934853879,
+          0.0004075097147107173,
+          8.822041446473946e-13
+        ],
+        "volatility": 0.004861757907368735
+      },
+      "frontier_volatility": [
+        0.00486175791109237,
+        0.006535259118307559,
+        0.009885319818037044,
+        0.013725890643440958,
+        0.017743284069880853,
+        0.021840149519685843,
+        0.025978916034893024,
+        0.03014232856792476,
+        0.03432141912159874,
+        0.03851108405820502,
+        0.04270821145882666,
+        0.046910798357321475,
+        0.051117498225921196,
+        0.05561975122139804,
+        0.06412692625131437,
+        0.07613684118203745,
+        0.0902578028058719,
+        0.10564667442435295,
+        0.12182391035395106,
+        0.1701021606332664
+      ],
+      "return_5_percent": {
+        "weights": [
+          0.25057705006038655,
+          0.1651030873473561,
+          1.6377063634484585e-11,
+          0.49999999999754896,
+          0.08431986257833152
+        ],
+        "volatility": 0.04172686266367296
+      },
+      "interactive_default": {
+        "volatility": 0.04152153294727636
+      },
+      "return_6_percent_safe_20": {
+        "weights": [
+          1.8465729558480153e-13,
+          0.22075259630688496,
+          0.014139716740708139,
+          0.6095872355597812,
+          0.1555204513924411
+        ],
+        "volatility": 0.0586801713859789
+      }
+    }
+  },
+  "models/qp_portfolio_frontier_duals.py": {
+    "source": "portfolio_optimization/QP_portfolio_frontier_duals.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with Clarabel instead of cuOpt.",
+    "expected": {
+      "return": [
+        0.023780016114697152,
+        0.025912916239428516,
+        0.028045909332473796,
+        0.030178902425537876,
+        0.032311895518609954,
+        0.034444888611687055,
+        0.03657788170475863,
+        0.03871087479782866,
+        0.040843867890900575,
+        0.042976860983973214,
+        0.045109854077052876,
+        0.04724284717012612,
+        0.0493758402632085,
+        0.0515088333562808,
+        0.05364182644934445,
+        0.05577481954241404,
+        0.05790781263548547,
+        0.06004080572855865,
+        0.062173798821636,
+        0.06430679191470186,
+        0.06643978500777376,
+        0.06857277810085209,
+        0.07070577119391949,
+        0.0728387642869921,
+        0.07497175738006541
+      ],
+      "volatility": [
+        0.00486175791109237,
+        0.005974760045056136,
+        0.008386656505663417,
+        0.011279926851140029,
+        0.014368650103513594,
+        0.017550383051242343,
+        0.020782450964406313,
+        0.0240445643409671,
+        0.027325965015288355,
+        0.030620452921161934,
+        0.03392421544594146,
+        0.03723478391918504,
+        0.04055049144974986,
+        0.043870172823166416,
+        0.04719298945456723,
+        0.05051832268788541,
+        0.05384570627401569,
+        0.058805497098943615,
+        0.06662974186200257,
+        0.07639750650402395,
+        0.0874600250821986,
+        0.09938588160620712,
+        0.11189938081057836,
+        0.12482437864677487,
+        0.16711140853978837
+      ],
+      "dual": [
+        5.655669681044608e-07,
+        0.011021921928217045,
+        0.02145661713929886,
+        0.03190498579100622,
+        0.042376882526805854,
+        0.05284877926448123,
+        0.06332067599954636,
+        0.07379257273580715,
+        0.08426446947219343,
+        0.09473636620861567,
+        0.10520826294694859,
+        0.11568015968233374,
+        0.1261520564185169,
+        0.13662395315484197,
+        0.14709584989105462,
+        0.15756774662748435,
+        0.16803964337437244,
+        0.36269492390199465,
+        0.5575481042819622,
+        0.7524012846583402,
+        0.9472544650342627,
+        1.1421076454149912,
+        1.3369608257865433,
+        1.5466742399563342,
+        13.152014984074018
+      ]
+    }
+  },
+  "models/cvar_portfolio_optimization.py": {
+    "source": "portfolio_optimization/cvar_portfolio_optimization.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with HiGHS instead of cuOpt. The function of the notebook was called with the small data set of the translation.",
+    "expected": {
+      "objective": 0.024779428979132254,
+      "weights": [
+        0.9477288008520277,
+        0.019743870045312705,
+        0.0,
+        0.03252732910266058,
+        0.0
+      ],
+      "cvar": 0.0003522111155281335,
+      "expected_return": 0.025483851210188518
+    }
+  },
+  "models/supplier_sourcing_frontier_duals.py": {
+    "source": "supplier_selection/supplier_sourcing_frontier_duals.ipynb",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with Clarabel instead of cuOpt.",
+    "expected": {
+      "base": {
+        "concentration": 0.2666666666666668,
+        "weights": [
+          0.08333333333333845,
+          0.08333333333333534,
+          0.08333333333333551,
+          0.08333333333332946,
+          0.08333333333333902,
+          0.08333333333333556,
+          0.08333333333333652,
+          0.08333333333332342,
+          0.08333333333333931,
+          0.08333333333332597,
+          0.08333333333331926,
+          0.08333333333334236
+        ]
+      },
+      "concentration": [
+        0.2667699425427585,
+        0.2681016185853508,
+        0.2709699013077785,
+        0.2753747907100433,
+        0.2813162867921431,
+        0.288794389554078,
+        0.29780909899584795,
+        0.3083604151174523,
+        0.3204941471970475,
+        0.3343111977411652,
+        0.35019913443381967,
+        0.3684926771627714,
+        0.38919456220729076,
+        0.41234646649782236,
+        0.43823211464584866,
+        0.4681442720741662,
+        0.5066703726163237,
+        0.5569681283389033
+      ],
+      "reliability": [
+        0.8519060531974367,
+        0.8573610802959173,
+        0.8628161073944342,
+        0.8682711344929563,
+        0.8737261615914791,
+        0.8791811886900013,
+        0.8846362157885241,
+        0.8900912428870467,
+        0.8955462699855695,
+        0.9010012970840944,
+        0.9064563241826145,
+        0.9119113512811371,
+        0.9173663783796595,
+        0.9228214054781825,
+        0.9282764325767064,
+        0.9337314596752282,
+        0.9391864867737502,
+        0.9446415138722724
+      ],
+      "dual": [
+        0.10327587608933322,
+        0.3849622274255784,
+        0.6666485787637145,
+        0.9483349301022187,
+        1.2300212814412759,
+        1.5117076327789667,
+        1.7933939841183955,
+        2.075080335456497,
+        2.3772970266742046,
+        2.700000109843526,
+        3.1327748263246606,
+        3.5742652666229584,
+        4.015755706921872,
+        4.489819344187717,
+        5.000746946513579,
+        6.156841480824076,
+        8.092404952326218,
+        10.348477123664955
+      ]
+    }
+  },
+  "models/max_supply.py": {
+    "source": "cuopt-agent/skills/max-supply/generic-max-supply/scripts/model.py",
+    "kind": "derived",
+    "note": "Model code of the notebook, solved with HiGHS instead of cuOpt. The two what-if values are published in cuopt-agent/cuopt_agent/data/max_supply_what_ifs/eval.",
+    "expected": {
+      "objective": 3460064.0,
+      "opening_stock": 3580065,
+      "fixed_purchases": 3460064
+    }
+  },
+  "models/cvrp_daily_deliveries.py": {
+    "source": "last_mile_delivery/cvrp_daily_deliveries.ipynb",
+    "kind": "derived",
+    "note": "Data of the notebook, solved with an independent CP-SAT model (oracle/routing_reference.py).",
+    "expected": {
+      "any_number_of_vehicles": {
+        "objective": 26.799999999999997
+      },
+      "all_vehicles": {
+        "objective": 28.199999999999996
+      }
+    }
+  },
+  "models/cvrptw_service_team_routing.py": {
+    "source": "last_mile_delivery/cvrptw_service_team_routing.ipynb, routing_optimization_over_server/cvrptw_service_team_routing.ipynb",
+    "kind": "derived",
+    "note": "Data of the notebook, solved with an independent CP-SAT model (oracle/routing_reference.py).",
+    "expected": {
+      "objective": 4.06
+    }
+  },
+  "models/intra_factory_transport.py": {
+    "source": "intra-factory_transport/intra-factory_transport.ipynb",
+    "kind": "derived",
+    "note": "Data of the notebook, solved with an independent CP-SAT model (oracle/routing_reference.py).",
+    "expected": {
+      "objective": 32.0
+    }
+  },
+  "models/cvrptw_benchmark_gehring_homberger.py": {
+    "source": "last_mile_delivery/cvrptw_benchmark_gehring_homberger.ipynb, routing_optimization_over_server/cvrptw_benchmark_gehring_homberger.ipynb",
+    "kind": "derived",
+    "note": "First 25 of 1000 customers. Data of the notebook, solved with an independent CP-SAT model (oracle/routing_reference.py).",
+    "expected": {
+      "objective": 4157.967709284752
+    }
+  }
+}
